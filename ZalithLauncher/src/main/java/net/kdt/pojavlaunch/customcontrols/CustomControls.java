@@ -44,11 +44,11 @@ public class CustomControls {
 		if (scaledAt <= 0f) scaledAt = 100f;
 		// Gson bypasses Kotlin's null-safety, so these "non-null" strings can still be null here.
 		Object n = mControlInfoDataList.name, v = mControlInfoDataList.version,
-				a = mControlInfoDataList.author, d = mControlInfoDataList.desc;
+				a = mControlInfoDataList.author, desc = mControlInfoDataList.desc;
 		if (n == null) mControlInfoDataList.name = "null";
 		if (v == null) mControlInfoDataList.version = "null";
 		if (a == null) mControlInfoDataList.author = "null";
-		if (d == null) mControlInfoDataList.desc = "null";
+		if (desc == null) mControlInfoDataList.desc = "null";
 
 		mControlDataList.removeIf(d -> d == null);
 		mJoystickDataList.removeIf(d -> d == null);
